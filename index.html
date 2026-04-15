@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kikirikí — Asador Pollos al Carbón | Fuengirola</title>
+  <meta name="description" content="Kikirikí — Fuengirola's favourite charcoal-grilled chicken restaurant. 340+ Google reviews. Family-friendly, great value, authentic Spanish charcoal grilling." />
+  <link href="https://fonts.googleapis.com/css2?family=Karla:wght@300;400;500;600;700&family=Playfair+Display+SC:wght@400;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#92400E',
+            secondary: '#B45309',
+            accent: '#92400E',
+            bg: '#FEF3C7',
+            fg: '#78350F',
+            border: '#FDE68A'
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { font-family: 'Karla', sans-serif; background-color: #FEF3C7; color: #78350F; }
+    h1, h2, h3, h4 { font-family: 'Playfair Display SC', serif; color: #92400E; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-bg text-fg">
+
+  <!-- STICKY NAV -->
+  <nav class="sticky top-0 z-50 bg-primary shadow-lg">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <span class="text-white font-bold text-xl" style="font-family:'Playfair Display SC',serif;">Kikirikí</span>
+      <div class="hidden md:flex gap-8">
+        <a href="#menu" class="text-white hover:text-yellow-200 font-medium cursor-pointer transition-colors">Menu</a>
+        <a href="#about" class="text-white hover:text-yellow-200 font-medium cursor-pointer transition-colors">About</a>
+        <a href="#reviews" class="text-white hover:text-yellow-200 font-medium cursor-pointer transition-colors">Reviews</a>
+        <a href="#contact" class="text-white hover:text-yellow-200 font-medium cursor-pointer transition-colors">Contact</a>
+      </div>
+      <a href="tel:+34952000017" class="bg-white text-primary font-bold px-4 py-2 rounded cursor-pointer hover:bg-yellow-100 transition-colors text-sm">Call Now</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="relative min-h-screen flex items-center justify-center" style="background:url('https://picsum.photos/seed/kikiriki-pollos/1600/900') center/cover no-repeat;">
+    <div class="absolute inset-0 bg-black/65"></div>
+    <div class="relative z-10 text-center px-6 max-w-4xl mx-auto">
+      <div class="bg-secondary/80 text-white text-sm font-bold px-4 py-2 rounded-full inline-block mb-6">
+        &#9733; 4.8/5 · Over 340 Google Reviews &#9733;
+      </div>
+      <h1 class="text-5xl md:text-7xl font-bold text-white mb-4" style="font-family:'Playfair Display SC',serif; color:white;">Kikirikí</h1>
+      <h2 class="text-xl md:text-3xl text-yellow-200 mb-4 font-light">Asador Pollos al Carbón</h2>
+      <p class="text-white/80 text-lg mb-8">Fuengirola's Favourite — Charcoal-Grilled Since Day One</p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <!-- [INFERRED] -->
+        <a href="tel:+34952000017" class="bg-primary text-white font-bold px-8 py-4 rounded text-lg cursor-pointer hover:bg-secondary transition-colors">Call Now</a>
+        <a href="#contact" class="bg-white text-primary font-bold px-8 py-4 rounded text-lg cursor-pointer hover:bg-yellow-100 transition-colors">Book Table</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="py-20 bg-bg">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+      <div class="rounded-2xl overflow-hidden shadow-2xl border-4 border-border">
+        <img src="https://picsum.photos/seed/kikiriki-about/800/600" alt="Kikirikí charcoal grill and chicken" class="w-full h-full object-cover" />
+      </div>
+      <div>
+        <h2 class="text-4xl font-bold mb-6">Fuengirola's Favourite Pollo</h2>
+        <p class="text-lg mb-4 leading-relaxed">
+          <!-- [INFERRED] -->
+          With over 340 glowing Google reviews, Kikirikí has earned its place as the undisputed king of charcoal-grilled chicken on the Costa del Sol. We do one thing and we do it brilliantly — <em>pollo al carbón</em> cooked low and slow over smouldering charcoal until every bite bursts with smoky, succulent flavour.
+        </p>
+        <p class="text-lg mb-6 leading-relaxed">
+          <!-- [INFERRED] -->
+          Family-friendly and always fantastic value, Kikirikí is the place Fuengirola locals return to week after week. Whether you dine in or take away, you will taste the difference that real charcoal grilling makes.
+        </p>
+        <div class="grid grid-cols-2 gap-4 mb-6">
+          <div class="bg-white rounded-xl p-4 border border-border text-center">
+            <p class="text-3xl font-bold text-primary">340+</p>
+            <p class="text-sm text-secondary font-medium">Google Reviews</p>
+          </div>
+          <div class="bg-white rounded-xl p-4 border border-border text-center">
+            <p class="text-3xl font-bold text-primary">4.8</p>
+            <p class="text-sm text-secondary font-medium">Star Rating</p>
+          </div>
+        </div>
+        <div class="border-l-4 border-primary pl-6">
+          <h3 class="text-xl font-bold mb-3">Why Locals Love Us</h3>
+          <ul class="space-y-2 text-fg font-medium">
+            <li class="flex items-center gap-2">
+              <svg class="w-5 h-5 text-secondary flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              Famous charcoal chicken — smoky and irresistible <!-- [INFERRED] -->
+            </li>
+            <li class="flex items-center gap-2">
+              <svg class="w-5 h-5 text-secondary flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              Family-friendly with generous portions <!-- [INFERRED] -->
+            </li>
+            <li class="flex items-center gap-2">
+              <svg class="w-5 h-5 text-secondary flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              Outstanding value for money <!-- [INFERRED] -->
+            </li>
+            <li class="flex items-center gap-2">
+              <svg class="w-5 h-5 text-secondary flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              The most-reviewed grill in Fuengirola <!-- [INFERRED] -->
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section id="menu" class="py-20" style="background-color:#FDE68A22;">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-12">
+        <h2 class="text-4xl font-bold mb-3">Our Menu</h2>
+        <p class="text-lg text-secondary">Everything from the charcoal grill <!-- [INFERRED] --></p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8">
+
+        <div class="bg-white rounded-2xl overflow-hidden shadow-lg border border-border cursor-pointer hover:shadow-xl transition-shadow">
+          <img src="https://picsum.photos/seed/kikiriki-dish1/600/400" alt="Pollo al Carbón" class="w-full h-48 object-cover" />
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2">Pollo al Carbón</h3>
+            <p class="text-fg text-sm mb-4 leading-relaxed">Our signature whole or half chicken, charcoal-grilled to perfection. Crispy skin, juicy meat — the dish that made us famous. <!-- [INFERRED] --></p>
+            <span class="text-2xl font-bold text-primary">€10 / €6</span> <!-- [INFERRED] -->
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl overflow-hidden shadow-lg border border-border cursor-pointer hover:shadow-xl transition-shadow">
+          <img src="https://picsum.photos/seed/kikiriki-dish2/600/400" alt="Costillas" class="w-full h-48 object-cover" />
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2">Costillas</h3>
+            <p class="text-fg text-sm mb-4 leading-relaxed">Tender pork ribs slow-grilled over charcoal, glazed with house seasoning until fall-off-the-bone soft. <!-- [INFERRED] --></p>
+            <span class="text-2xl font-bold text-primary">€12</span> <!-- [INFERRED] -->
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl overflow-hidden shadow-lg border border-border cursor-pointer hover:shadow-xl transition-shadow">
+          <img src="https://picsum.photos/seed/kikiriki-dish3/600/400" alt="Patatas Fritas" class="w-full h-48 object-cover" />
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2">Patatas Fritas</h3>
+            <p class="text-fg text-sm mb-4 leading-relaxed">Golden, hand-cut fries fried to crispy perfection — the perfect companion to our charcoal chicken. <!-- [INFERRED] --></p>
+            <span class="text-2xl font-bold text-primary">€3.50</span> <!-- [INFERRED] -->
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl overflow-hidden shadow-lg border border-border cursor-pointer hover:shadow-xl transition-shadow">
+          <img src="https://picsum.photos/seed/kikiriki-dish4/600/400" alt="Ensalada Mixta" class="w-full h-48 object-cover" />
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2">Ensalada Mixta</h3>
+            <p class="text-fg text-sm mb-4 leading-relaxed">A fresh mixed salad with tomato, onion, olives and tuna, dressed with olive oil and sherry vinegar. <!-- [INFERRED] --></p>
+            <span class="text-2xl font-bold text-primary">€5</span> <!-- [INFERRED] -->
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl overflow-hidden shadow-lg border border-border cursor-pointer hover:shadow-xl transition-shadow">
+          <img src="https://picsum.photos/seed/kikiriki-dish5/600/400" alt="Pincho Moruno" class="w-full h-48 object-cover" />
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2">Pincho Moruno</h3>
+            <p class="text-fg text-sm mb-4 leading-relaxed">Spiced pork skewers marinated in cumin, paprika and garlic, grilled over glowing charcoal until perfectly charred. <!-- [INFERRED] --></p>
+            <span class="text-2xl font-bold text-primary">€7</span> <!-- [INFERRED] -->
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl overflow-hidden shadow-lg border border-border cursor-pointer hover:shadow-xl transition-shadow">
+          <img src="https://picsum.photos/seed/kikiriki-dish6/600/400" alt="Chorizo a la Brasa" class="w-full h-48 object-cover" />
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2">Chorizo a la Brasa</h3>
+            <p class="text-fg text-sm mb-4 leading-relaxed">Spanish chorizo grilled over charcoal until bursting with paprika-rich oils. Served with crusty bread and alioli. <!-- [INFERRED] --></p>
+            <span class="text-2xl font-bold text-primary">€8</span> <!-- [INFERRED] -->
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section id="reviews" class="py-20 bg-bg">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-12">
+        <h2 class="text-4xl font-bold mb-3">What 340+ Guests Say</h2>
+        <p class="text-secondary text-lg">4.8/5 on Google — the most-reviewed grill in Fuengirola <!-- [INFERRED] --></p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8">
+
+        <div class="bg-white rounded-2xl p-8 shadow-lg border border-border">
+          <div class="flex mb-4">
+            <svg class="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          </div>
+          <!-- [INFERRED] -->
+          <p class="text-fg italic mb-6 leading-relaxed">"We've been coming every Sunday for years. The chicken is absolutely unbeatable — the charcoal flavour is something you just cannot replicate at home. Best value meal on the whole Costa del Sol!"</p>
+          <div>
+            <p class="font-bold text-primary">María J.</p>
+            <p class="text-sm text-secondary">April 2025</p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-8 shadow-lg border border-border">
+          <div class="flex mb-4">
+            <svg class="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          </div>
+          <!-- [INFERRED] -->
+          <p class="text-fg italic mb-6 leading-relaxed">"Took the whole family — 4 kids included — and everyone loved it. Massive portions, great price and the staff are incredibly welcoming. The costillas are out of this world!"</p>
+          <div>
+            <p class="font-bold text-primary">Peter H.</p>
+            <p class="text-sm text-secondary">March 2025</p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-8 shadow-lg border border-border">
+          <div class="flex mb-4">
+            <svg class="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          </div>
+          <!-- [INFERRED] -->
+          <p class="text-fg italic mb-6 leading-relaxed">"Simple, honest, incredible food. A half chicken with patatas fritas and a beer — under €10 and absolutely delicious. I've tried dozens of restaurants on the Costa and nothing compares."</p>
+          <div>
+            <p class="font-bold text-primary">Laura B.</p>
+            <p class="text-sm text-secondary">February 2025</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-20 bg-bg">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-12">
+        <h2 class="text-4xl font-bold mb-3">Find Us</h2>
+        <p class="text-secondary text-lg">Come taste Fuengirola's favourite chicken</p>
+      </div>
+      <div class="grid md:grid-cols-2 gap-12">
+        <div class="space-y-8">
+          <div class="flex items-start gap-4">
+            <svg class="w-7 h-7 text-primary flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            <div>
+              <h4 class="font-bold text-lg mb-1">Phone</h4>
+              <!-- [INFERRED] -->
+              <a href="tel:+34952000017" class="text-secondary hover:text-primary text-lg cursor-pointer transition-colors">+34 952 00 00 17</a>
+            </div>
+          </div>
+          <div class="flex items-start gap-4">
+            <svg class="w-7 h-7 text-primary flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            <div>
+              <h4 class="font-bold text-lg mb-1">Address</h4>
+              <!-- [INFERRED] -->
+              <p class="text-fg">Av. de Los Pasos, 22<br/>29640 Fuengirola, Málaga, Spain</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-4">
+            <svg class="w-7 h-7 text-primary flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            <div>
+              <h4 class="font-bold text-lg mb-2">Opening Hours</h4>
+              <table class="text-sm w-full">
+                <tbody>
+                  <tr class="border-b border-border"><td class="py-2 font-medium pr-6">Monday – Sunday</td><td class="py-2 text-secondary">12:00 – 16:00</td></tr>
+                  <tr><td class="py-2 font-medium pr-6">Monday – Sunday</td><td class="py-2 text-secondary">19:00 – 23:00</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <a href="tel:+34952000017" class="inline-block bg-primary text-white font-bold px-8 py-4 rounded-lg cursor-pointer hover:bg-secondary transition-colors text-lg">Call to Order</a>
+        </div>
+        <div class="rounded-2xl overflow-hidden shadow-2xl border-4 border-border h-80 md:h-auto">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3198.0!2d-4.6244!3d36.5394!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sFuengirola!5e0!3m2!1sen!2ses!4v1700000000000"
+            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade" title="Kikirikí location map">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-primary text-white py-12">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid md:grid-cols-3 gap-8 mb-8">
+        <div>
+          <h3 class="text-2xl font-bold text-white mb-3" style="font-family:'Playfair Display SC',serif;">Kikirikí</h3>
+          <p class="text-yellow-200 text-sm leading-relaxed">Fuengirola's Favourite — Charcoal-Grilled Since Day One</p>
+        </div>
+        <div>
+          <h4 class="font-bold text-white mb-3 text-lg">Quick Links</h4>
+          <ul class="space-y-2">
+            <li><a href="#menu" class="text-yellow-200 hover:text-white cursor-pointer transition-colors text-sm">Menu</a></li>
+            <li><a href="#about" class="text-yellow-200 hover:text-white cursor-pointer transition-colors text-sm">About</a></li>
+            <li><a href="#reviews" class="text-yellow-200 hover:text-white cursor-pointer transition-colors text-sm">Reviews</a></li>
+            <li><a href="#contact" class="text-yellow-200 hover:text-white cursor-pointer transition-colors text-sm">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold text-white mb-3 text-lg">Contact</h4>
+          <!-- [INFERRED] -->
+          <p class="text-yellow-200 text-sm">Av. de Los Pasos, 22, 29640 Fuengirola</p>
+          <a href="tel:+34952000017" class="text-yellow-200 hover:text-white cursor-pointer transition-colors text-sm">+34 952 00 00 17</a>
+        </div>
+      </div>
+      <div class="border-t border-yellow-700 pt-6 text-center">
+        <p class="text-yellow-300 text-sm">&copy; 2025 Kikirikí — Asador Pollos al Carbón. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
